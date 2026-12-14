@@ -1,0 +1,5 @@
+20k images- https://www.kaggle.com/datasets/utkarshsaxenadn/fast-food-classification-dataset
+
+6th exp - https://data.caltech.edu/records/mzrjq-6wc02
+
+Credit card - https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
